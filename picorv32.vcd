@@ -1,0 +1,198 @@
+$date
+	Mon Dec 07 13:48:22 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module picorv32_tb $end
+$var wire 32 ! pc [31:0] $end
+$var wire 1 " mem_we $end
+$var wire 32 # mem_wdata [31:0] $end
+$var wire 32 $ mem_addr [31:0] $end
+$var reg 1 % clk $end
+$var reg 32 & instr [31:0] $end
+$var reg 32 ' mem_rdata [31:0] $end
+$var reg 1 ( reset $end
+$scope module uut $end
+$var wire 1 % clk $end
+$var wire 32 ) instr [31:0] $end
+$var wire 32 * mem_rdata [31:0] $end
+$var wire 1 ( reset $end
+$var wire 5 + rs2 [4:0] $end
+$var wire 5 , rs1 [4:0] $end
+$var wire 5 - rd [4:0] $end
+$var wire 7 . opcode [6:0] $end
+$var wire 32 / imm_s [31:0] $end
+$var wire 32 0 imm_i [31:0] $end
+$var wire 7 1 funct7 [6:0] $end
+$var wire 3 2 funct3 [2:0] $end
+$var parameter 32 3 XLEN $end
+$var reg 32 4 mem_addr [31:0] $end
+$var reg 32 5 mem_wdata [31:0] $end
+$var reg 1 " mem_we $end
+$var reg 32 6 pc [31:0] $end
+$var integer 32 7 i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 3
+$end
+#0
+$dumpvars
+bx 7
+bx 6
+bx 5
+bx 4
+bx 2
+bx 1
+bx 0
+bx /
+bx .
+bx -
+bx ,
+bx +
+b0 *
+bx )
+1(
+b0 '
+bx &
+0%
+bx $
+bx #
+x"
+bx !
+$end
+#5000
+b10011 .
+b1 -
+b0 2
+b0 ,
+b1010 +
+b0 1
+b1010 0
+b1 /
+b101000000000000010010011 &
+b101000000000000010010011 )
+0"
+b0 #
+b0 5
+b0 $
+b0 4
+b0 !
+b0 6
+b100000 7
+1%
+#10000
+0%
+#15000
+b100000 7
+1%
+#20000
+0%
+0(
+#25000
+b10 -
+b101 +
+b101 0
+b10 /
+b10100000000000100010011 &
+b10100000000000100010011 )
+b100 !
+b100 6
+1%
+#30000
+0%
+#35000
+b110011 .
+b11 -
+b1 ,
+b10 +
+b10 0
+b11 /
+b1000001000000110110011 &
+b1000001000000110110011 )
+b1000 !
+b1000 6
+1%
+#40000
+0%
+#45000
+b100 -
+b100000 1
+b10000000010 0
+b10000000100 /
+b1000000001000001000001000110011 &
+b1000000001000001000001000110011 )
+b1100 !
+b1100 6
+1%
+#50000
+0%
+#55000
+b101 -
+b111 2
+b0 1
+b10 0
+b101 /
+b1000001111001010110011 &
+b1000001111001010110011 )
+b10000 !
+b10000 6
+1%
+#60000
+0%
+#65000
+b110 -
+b110 2
+b110 /
+b1000001110001100110011 &
+b1000001110001100110011 )
+b10100 !
+b10100 6
+1%
+#70000
+0%
+#75000
+b10011 .
+b0 -
+b0 2
+b0 ,
+b0 +
+b0 0
+b0 /
+b10011 &
+b10011 )
+b11000 !
+b11000 6
+1%
+#80000
+0%
+#85000
+b11100 !
+b11100 6
+1%
+#90000
+0%
+#95000
+b100000 !
+b100000 6
+1%
+#100000
+0%
+#105000
+b100100 !
+b100100 6
+1%
+#110000
+0%
+#115000
+b101000 !
+b101000 6
+1%
+#120000
+0%
